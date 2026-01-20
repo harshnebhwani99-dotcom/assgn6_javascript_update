@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metacube Parking System</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+
+<!-- Header -->
+<header class="header">
+    <h2 class="logo">Metacube Parking System</h2>
+
+
+    <nav class="navbar">
+        <a href="#employee">Add Employee</a>
+        <a href="#vehicle">Add Vehicle</a>
+        <a href="#feedback">Feedback</a>
+        <a href="#pricing">Pricing</a>
+    </nav>
+</header>
+
+
+<!-- Cover Image -->
+<section class="cover">
+    <img src="parking.png" alt="Parking Image">
+</section>
+
+
+<!-- Add Employee -->
+<section id="employee" class="section">
+    <details id="employeeDetails" open>
+    <!-- <h2 class="section-title">Add Employee</h2> -->
+    <summary class="section-title">Add Employee</summary>
+
+
+    <div class="section-content">
+        <img src="Add-employee-image.png" alt="Employee">
+
+
+        <form class="form-box" id="employeeForm">
+           
+            <div class="form-group form-step active">
+                <label>Enter your name</label>
+                <input type="text" id="empName">
+                <small class="error-text" style="margin-top: 10px;"></small>
+            </div>
+
+
+           
+            <div class="form-group form-step">
+
+
+                <p id="label-gender" style="color: black; display:none;"></p>
+                    <br>
+                    <label for="male" style="display: inline;">Male</label>
+                    <input type="radio" id="male" name="gender" value="Male" class="radio-input" style="width: 12px;">
+                   
+                    <label for="female" style="display: inline; margin-left: 4px;">Female</label>
+                    <input type="radio" id="female" name="gender" value="Female" class="radio-input" style="width: 12px;">
+                   
+                    <label for="other" style="display: inline; margin-left: 4px;">Other</label>
+                    <input type="radio"  id="other" name="gender" value="Other" class="radio-input" style="width: 12px; margin-left: 4px;">            
+                 
+                    <small class="error-text" style="margin-top: 10px;"></small>
+            </div>
+
+
+            <div class="form-group form-step">
+                <p id="label-email" style="color: black; display:none;"></p>
+                <input type="text" id="empEmail">
+                <small class="error-text" style="margin-top: 10px;"></small>
+            </div>
+
+
+           
+
+
+            <div class="form-group form-step">
+                <p id="label-password" style="color: black; display:none;"></p>
+                <input type="password" id="empPassword">
+                <small class="error-text" style="margin-top: 10px;"></small>
+            </div>
+           
+            <div class="form-group form-step">
+                <p id="label-confirm-password" style="color: black; display:none;"></p>
+                <input type="password" id="empConfirm">
+                <small class="error-text" style="margin-top: 10px;"></small>
+            </div>
+
+
+            <!-- <div class="form-group form-step">
+                <label>Phone Number</label>
+                <input type="text" id="empPhone">
+                <small class="error-text"></small>
+            </div> -->
+
+
+            <div class="form-group form-step">
+                <p id="label-phone" style="color: rgb(12, 12, 12); display:none;"></p>
+                <input type="text" id="empPhone">
+                <small id="error-ph" style="color: red; margin-top: 10px;"></small>
+            </div>
+       
+           
+        </form>
+        <div style="display: flex; flex-direction: column; display: none;" id="empSuccessDiv">
+            <div id="empSuccess" style="margin-top: 30px; color: green; display:none; font-weight: bold; font-size: x-large;"></div>
+            <div id="empSuccess-2" style="margin-top: 100px; color: rgb(0, 0, 0); display:none;  font-size:medium;"></div>
+        </div>
+        <!-- <div id="empSuccess" style="margin-top: 15px; color: green; display:none; font-weight: bold; font-size:x-large"></div> -->
+    </div>
+    </details>
+</section>
+
+
+<!-- Add Vehicle -->
+<section id="vehicle" class="section">
+    <details id="vehicleDetails">
+   
+    <summary class="section-title">Add Vehicle</summary>
+
+
+    <div class="section-content">
+        <img src="Add-vehicle-image.png" alt="Vehicle">
+
+
+        <form class="form-box" id="vehicleForm">
+            <div class="form-group-vehicle form-step">
+                <label style="margin-bottom: 10px;">Vehicle Type</label>
+                <select id="vehicleType">
+                    <option >Select</option>
+                    <option value="cycle">Cycle</option>
+                    <option value="two-wheeler">Two Wheeler</option>
+                    <option value="four-wheeler">Four Wheeler</option>
+                </select>
+                <small class="error-text"></small>
+            </div>
+
+
+            <div class="form-group-vehicle form-step">
+                <label style="margin-bottom: 10px;">Vehicle Number</label>
+                <input type="text" placeholder="RJ14-AB-1234" required id="vehicle-number">
+                <small class="error-text"></small>
+            </div>
+
+
+            <div class="form-group-vehicle form-step">
+                <label for="" style="margin-bottom: 10px;">Vehicle Identification:</label>
+                <textarea name="" id="vehicle-textArea" rows="4"></textarea>
+                <small class="error-text"></small>
+            </div>
+
+
+           
+            <!-- <button type="submit">Add Vehicle</button> -->
+        </form>
+        <div style="display: flex; flex-direction: column; display: none;" id="vehicleSuccessDiv">
+            <div id="empSuccessVehicel" style="margin-top: 30px; color: green; display:none; font-weight: bold; font-size: x-large;"></div>
+            <div id="empSuccessVehicel-2" style="margin-top: 100px; color: rgb(0, 0, 0); display:none;  font-size:medium;"></div>
+        </div>
+    </div>
+    </details>
+</section>
+
+
+<!-- Feedback
+<section id="feedback" class="section">
+   
+    <details>
+    <summary class="section-title">Feedback</summary>
+    <h2 class="section-title">Feedback</h2> -->
+
+
+    <!-- <div class="section-content">
+        <img src="feedback-icon.png" alt="Feedback">
+
+
+        <form class="form-box">
+            <label>Name</label>
+            <input type="text" required>
+
+
+            <label>Email</label>
+            <input type="email" required>
+
+
+            <label>Message</label>
+            <textarea rows="5" placeholder="Write your Feedback" required></textarea>
+
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    </details>
+</section> -->
+
+
+<!-- Pricing -->
+<section id="pricing-section" class="section">
+    <details id="pricingDetails">
+    <summary class="section-title">Pricing Plans</summary>
+    
+        <div>
+            <div class="" style="margin-top: 20px;">
+                <label>Select Currency:</label>
+                <select style="width: 300px; height: 25px; border-radius: 5px;" id="currency-dropdown">
+                    <option value="">Select</option>
+                    <option value="inr">INR</option>
+                    <option value="usd">USD</option>
+                    <option value="yen">YEN</option>
+                </select>
+            </div>
+            <div class="pricing" style="display:none; display: flex; flex-direction: column; gap: 20px;" id="price-cards">
+                <div class="price-card">
+                    <h3>Daily Pass</h3>
+                    <hr>
+                    <p id="daily"></p>
+                
+                    <button type="submit" class="price-select-button" id="buy-daily">BUY</button>
+                </div>
+
+
+                <div class="price-card">
+                    <h3>Monthly Pass</h3>
+                    <hr>
+                    <p id="monthly"></p>
+                
+                    <button type="submit" class="price-select-button" id="buy-monthly">BUY</button>
+                </div>
+
+
+                <div class="price-card">
+                    <h3>Yearly Pass</h3>
+                    <hr>
+                    <p id="yearly"></p>
+                
+                    <button type="submit" class="price-select-button" id="buy-yearly">Buy</button>
+                </div>
+            </div>
+        </div>
+
+        
+    
+    </details>
+    
+</section>
+
+
+<!-- Footer -->
+<footer class="footer">
+    <p>© 2024 Metacube Parking System</p>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
